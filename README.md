@@ -12,13 +12,19 @@ Plataforma **local** para entrenar tus propios modelos de IA con tus datos — s
 
 El código fuente está en un repositorio **privado** y se comparte **bajo solicitud**.
 
+<img width="3839" height="2000" alt="image" src="https://github.com/user-attachments/assets/dddee1cf-b662-4dfa-811e-2a08751049ff" />
+
+<img width="3839" height="1855" alt="image" src="https://github.com/user-attachments/assets/45d7bc43-9fd4-4bec-99b4-0c9f428224be" />
+
+<img width="3829" height="2041" alt="image" src="https://github.com/user-attachments/assets/cc3ebb74-a63d-4a61-94a7-7eb4f3cdfc12" />
+
 ## Solicitar acceso
 
 ¿Quieres acceso al código? Completa este breve formulario y te invitaremos al repositorio:
 
 ### 👉 [Formulario de solicitud de acceso](https://docs.google.com/forms/d/e/1FAIpQLSeu6ABZmTsFj0EAX-2qxZ8zg1XvU3zl2fXctSp5S4zQ_a_kWA/viewform)
 
-¿Prefieres no usar el formulario? Escríbenos a **nseguel@tucadis.cl**.
+
 
 ---
 
